@@ -279,7 +279,7 @@ config = {
 """,
     'screenshots_folder': "screenshots",
     'gui_title': 'happyww',  # Optional
-    '# mirrorchyan_rid': removed,  # 私有构建不走 MirrorChyan: the full zip's About page takes a CDK for MirrorChyan updates
+    # 'mirrorchyan_rid': removed,  # 私有构建不走 MirrorChyan
     'game_name': 'Wuthering Waves',
     # 'coco_feature_folder': get_path(__file__, 'assets/coco_feature'),  # required if using feature detection
     'log_file': 'logs/happyww.log',  # Optional, auto rotating every day
