@@ -1,0 +1,32 @@
+name: "happyww"
+uac: true
+icon: "icons/icon.png"
+website: "https://github.com/piratebbc/happyww"
+keep_releases: 30
+
+profiles:
+  - name: "China"
+    git_url: "https://github.com/piratebbc/happyww-update.git"
+    admin: true
+    main_script: "main.py"
+    requires_python: "3.12"
+    requirements: "requirements.txt"
+    use_pythonw: true
+    pip_args: "--no-deps"
+    show_add_defender: true
+    update: # the full zip (package_update in build.yml): MirrorChyan first, which needs the user's CDK
+      sources:
+        - type: github
+          repo: "piratebbc/happyww"
+    # PYTHONPATH: "your/default/path" # Optional, will be "" if missing
+
+  - name: "Global"
+    git_url: "https://github.com/piratebbc/happyww-update.git"
+    main_script: "main.py"
+    requirements: "requirements.txt"
+    update: # the full zip, from GitHub releases
+      sources:
+        - type: github
+          repo: "piratebbc/happyww"
+
+
